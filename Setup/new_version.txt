@@ -1,5 +1,5 @@
 [New version]
-CShop_Tong=7.0.1
+CShop_Tong=7.0.2
 [setup_file]
-setup_filename=Setup_CShop_TONG_20261201.exe
+setup_filename=Setup_CShop_TONG_20261208.exe
 
